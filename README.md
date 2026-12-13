@@ -7,6 +7,8 @@
 > 分析基于 APK 静态逆向，**未动态运行、未向任何服务器发送数据**。结论可能不完整，欢迎补充证据或提出更正。
 >
 > 请勿将本仓库内容用于未授权测试、骚扰、攻击或其他违法用途。
+>
+> 如发现事实错误或归属判断有误，欢迎开 Issue 指正，核实后会更正。
 
 > 本仓库为**脱敏版**：省略运营商名称、域名、证书主体与 MNC 具体值，以降低法律风险。包名、SHA-256、证书指纹、组件名与行为描述完整保留，足以自查。文中 `dm.operator.example` 为占位域名，不是真实服务器。
 
@@ -48,7 +50,7 @@
 | 签名证书有效期 | 2019-03-21 至 2069-03-08 |
 | `sharedUserId` | `com.mobiletools.systemhelper.uid` |
 | Launcher | **无**（没有 MAIN/LAUNCHER Activity） |
-| 百度 LBS Key | `IGY6EFGRsixbYqk7GeZdAOD2Od3Rj7iF` |
+| 百度 LBS Key | `IGY6EFGR************************` |
 | 加密公钥 | `assets/pub.cer`，Subject `C=CN, O=[REDACTED], CN=[REDACTED]`，**1024-bit RSA**，有效期 2019–2119 |
 
 > 说明：APK 文件本身是用户提供的样本；本仓库不附带、不分发该 APK。
@@ -411,7 +413,7 @@ adb shell pm path com.mobiletools.systemhelper
 - Activity action：`com.mobiletools.systemhelper.activity.testactivity`
 - SharedPreferences：`com_mobiletools_systemhelper_preference.xml`
 - SQLite：`systemhelper`（表 `dmregister`）、`signalhelper`（表 `signal`）
-- 百度 LBS Key：`IGY6EFGRsixbYqk7GeZdAOD2Od3Rj7iF`
+- 百度 LBS Key：`IGY6EFGR************************`
 - 加密公钥：`assets/pub.cer`（证书主体已脱敏，1024-bit RSA）
 
 ---
