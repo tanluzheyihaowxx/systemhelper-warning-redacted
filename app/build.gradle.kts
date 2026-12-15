@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.tanluzheyihaowxx.systemhelperdetector"
-    compileSdk = 35
+    // Cloud build uses the Android 15 SDK image on GitHub Actions.\n    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.tanluzheyihaowxx.systemhelperdetector"
